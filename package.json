@@ -1,0 +1,34 @@
+{
+  "name": "food-supplier-system",
+  "version": "1.0.0",
+  "description": "A scalable Node.js + TypeScript project template for backend systems.",
+  "author": "Your Name",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch",
+    "start": "node dist/index.js",
+    "dev": "npm-run-all --parallel watch serve",
+    "serve": "nodemon dist/index.js",
+    "clean": "rm -rf dist",
+    "lint": "eslint . --ext .ts",
+    "format": "prettier --write .",
+    "prepare": "husky install",
+    "test": "jest"
+  },
+  "devDependencies": {
+    "@types/jest": "^30.0.0",
+    "@types/node": "^20.0.0",
+    "@typescript-eslint/eslint-plugin": "^7.0.0",
+    "@typescript-eslint/parser": "^7.0.0",
+    "eslint": "^8.57.0",
+    "husky": "^9.0.10",
+    "jest": "^30.0.5",
+    "nodemon": "^3.0.1",
+    "npm-run-all": "^4.1.5",
+    "prettier": "^3.2.5",
+    "ts-jest": "^29.4.1",
+    "typescript": "^5.5.0"
+  }
+}
